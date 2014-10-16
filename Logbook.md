@@ -8,4 +8,6 @@ I found any interesting paper too: [Does Bug Prediction Support Human Developers
 
 We were talking about the name and Professor Rui suggested that we use "Schwa", that were the first characters of the Turing Machine. Yeap, we have very creative people :)
 
+David Lo will help us defining the models of the repositories http://scholar.google.com/citations?user=Ra4bt-oAAAAJ.
+
 Tomorrow I need really to start reading this sources and see what people are doing in Mining Software Repositories and Bug Prediction.
