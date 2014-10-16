@@ -10,4 +10,10 @@ We were talking about the name and Professor Rui suggested that we use "Schwa", 
 
 David Lo will help us defining the models of the repositories http://scholar.google.com/citations?user=Ra4bt-oAAAAJ.
 
+Alexandre Perez gave me more useful links to read:
+- ASE: http://ase2014.org/
+- FSE: http://fse22.gatech.edu/
+- TSE: http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=32
+- TOSEM: http://tosem.acm.org/
+
 Tomorrow I need really to start reading this sources and see what people are doing in Mining Software Repositories and Bug Prediction.
