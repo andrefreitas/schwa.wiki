@@ -17,3 +17,11 @@ Alexandre Perez gave me more useful links to read:
 - TOSEM: http://tosem.acm.org/
 
 Tomorrow I need really to start reading this sources and see what people are doing in Mining Software Repositories and Bug Prediction.
+
+# 17th October 2014
+I have started reading "Bug prediction at Google". They use machine learning and statistical analysis to guess if a component is buggy. The algorithm is a very cheap one: the bugs should be in the files that have most commits related to bug fixing. The problem was that if we fixed a file, the algorithm was giving too much attention to the older commits. Therefore, a fixed file was still appearing as a buggy one due the ammount of bug fixing commits. Considering this, they changed the formula of the score:
+![](https://lh6.googleusercontent.com/AJBBJJXgQZ4q0PFyrddaLssDM7Dxal2Ls2wb23rvDiQZAj_R2tcGgtb-Dl1s1lhFJPBRAG0vyPC1BOTmrdovMxyHQaoRDJmeXwz2OfXKQLWxu1GfqbE)
+
+Ti is the time stamp of the bug fixing commit and is normalized from 0 (project start) to 1.
+
+ One can simply say "why we don't consider the ratio non-fixing commits / bug-fixing commits" Well, they tried this but found the results unsatisfying.
