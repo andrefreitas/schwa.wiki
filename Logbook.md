@@ -23,5 +23,6 @@ I have started reading "Bug prediction at Google". They use machine learning and
 ![](https://lh6.googleusercontent.com/AJBBJJXgQZ4q0PFyrddaLssDM7Dxal2Ls2wb23rvDiQZAj_R2tcGgtb-Dl1s1lhFJPBRAG0vyPC1BOTmrdovMxyHQaoRDJmeXwz2OfXKQLWxu1GfqbE)
 
 Ti is the time stamp of the bug fixing commit and is normalized from 0 (project start) to 1.
+One can simply say "why we don't consider the ratio non-fixing commits / bug-fixing commits" Well, they tried this but found the results unsatisfying.
 
- One can simply say "why we don't consider the ratio non-fixing commits / bug-fixing commits" Well, they tried this but found the results unsatisfying.
+So I just wanted to start playing and I implemented the Google algorithm to score files. I created the core package to represent the Repository model (this model was temporary). Since the code needs to scale, I used maps to access files instead of doing loops to find them: "main.java" -> <File Instance>
