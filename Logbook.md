@@ -1,6 +1,6 @@
 # 16th October 2014
 Today we started the journey! Professor Rui Maranhão shared with me some links that I should read:
-- [Bug Predcition at Google](http://google-engtools.blogspot.pt/2011/12/bug-prediction-at-google.html)
+- [Bug Prediction at Google](http://google-engtools.blogspot.pt/2011/12/bug-prediction-at-google.html)
 - [The 11th Working Conference on Mining Software Repositories](http://2014.msrconf.org)
 - [36th International Conference on Software Engineering](http://2014.icse-conferences.org)
 
