@@ -29,4 +29,13 @@ So I just wanted to start playing and I implemented the Google algorithm to scor
 
 While I was driving home I was thinking in another metrics we can use. For an instance, when people code at night usually the next day in the morning the code that they thaught that was perfect and amazing, doesn't work. If a commit changed a lot of code, like the programmer coded too much fast, it may be faulty.
 
+# 24th October 2014
+Today I started reading in the morning the "Degree project Mining Git Repositories An introduction to repository mining". It was very useful to read how mining GIT is beeing done and the author created a tool called Doris. The author describes the process of researching of what is beeing done, some benchmarks and how the tool is used. I reached this conclusions:
+- For large repositories we need a lot of disk space and hours to clone. Git's own project on Github took 38 hours to clone. We need to have a server close to Github server's to have more network speed;
+- We need to find a very efficient way to have the metadata of the repository. The author used XML because we have XPATH to retrieve data;
+- There are some bugs that may appear when we are reading the commits such as character's encoding;
+- There research of minning GIT repositories is very poor because people focus more in CVS in a lot of papers;
+- "Git repositories are not discussed much in academic works."
+- Some tools for minning GIT are hard to use because they have dependencies and poor documentation: Kenyon, APFEL, Evoizer, git_mining_tools, Shrimp,Gitdm.
 
+The good news is that we are making a completely new product (yay :D) and the bad is that we may have problems finding research on mining Git repositories (challenge accepted).
