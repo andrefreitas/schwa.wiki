@@ -39,3 +39,6 @@ Today I started reading in the morning the "Degree project Mining Git Repositori
 - Some tools for minning GIT are hard to use because they have dependencies and poor documentation: Kenyon, APFEL, Evoizer, git_mining_tools, Shrimp,Gitdm.
 
 The good news is that we are making a completely new product (yay :D) and the bad is that we may have problems finding research on mining Git repositories (challenge accepted).
+
+# 31th October 2014
+Today I started reading "Repositories to Improve Bug Finding Techniques". I didnt't finish my reading but this paper is very insteresting because it talks about how we can relate code changes to commits and then do the bug prevision.
