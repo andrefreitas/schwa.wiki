@@ -57,6 +57,7 @@ Finally, I finished my reading. The paper "Automatic Mining of Source Code Repos
 - They said that in the future they need to extend the tool to analyse more kind of bugs.
 
 **Conclusions**
+
 This is the first paper that I actually see that pays attention to code changes. The conclusion that I get is that we need to analyse how code changes between commits and see what type of bug fixing this is. So, just checking if a commit is a bug fix is not enough: we need to determine what is the bug!
 
 They needed, like us, to create a model of the CVS repository to improve the information retrieval. It was used Perl and MySQL.
