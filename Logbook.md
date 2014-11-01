@@ -41,4 +41,24 @@ Today I started reading in the morning the "Degree project Mining Git Repositori
 The good news is that we are making a completely new product (yay :D) and the bad is that we may have problems finding research on mining Git repositories (challenge accepted).
 
 # 31th October 2014
-Today I started reading "Repositories to Improve Bug Finding Techniques". I didnt't finish my reading but this paper is very insteresting because it talks about how we can relate code changes to commits and then do the bug prevision.
+Today I started reading "Automatic Mining of Source Code Repositories
+to Improve Bug Finding Techniques" from 2005. I didnt't finish my reading but this paper is very interesting because it talks about how we can relate code changes to commits and then do the bug prevision.
+
+# 1st November 2014
+Finally, I finished my reading. The paper "Automatic Mining of Source Code Repositories to Improve Bug Finding Techniques" from 2005, explains how a tool to mine software repositories was created. 
+
+**The tool works like this:**
+- It looks to code changes and do not pay attention to commit messages because it was hard to correlate bug reports and the corresponding code changes;
+- They listed the typical kind of bugs we see in a software  and produced a statical analysis tool;
+- The source code checker tries to find the most common type of bugs, ex. returns of functions that doesn't check the variable if is null, and outputs a list of warnings in the source code;
+- The problem is that the static analysis can produce a lot of false positives so the tool tries to predict the warnings that are most likely to be false positives or not, ranking them.
+- The algorithm of raking these warnings use historical context, the list of functions that are related in a potential bug fixing commit, and contemporary context information, that is looking in all the source code if the bug could be killed (this may not be clear);
+- They just analysed one kind of bug: Not checking the return of a function;
+- They said that in the future they need to extend the tool to analyse more kind of bugs.
+
+**Conclusions**
+This is the first paper that I actually see that pays attention to code changes. The conclusion that I get is that we need to analyse how code changes between commits and see what type of bug fixing this is. So, just checking if a commit is a bug fix is not enough: we need to determine what is the bug!
+
+They needed, like us, to create a model of the CVS repository to improve the information retrieval. It was used Perl and MySQL.
+
+We can improve our tool, analysing more types of bugs in code source changes.
