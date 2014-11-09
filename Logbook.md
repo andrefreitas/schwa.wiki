@@ -63,3 +63,31 @@ This is the first paper that I actually see that pays attention to code changes.
 They needed, like us, to create a model of the CVS repository to improve the information retrieval. It was used Perl and MySQL.
 
 We can improve our tool, analysing more types of bugs in code source changes.
+
+# 9th November 2014
+Today I read the paper "Does Bug Prediction Support Human Developers? Findings From a Google Case Study" to see how developer react to this kind of tools. This paper describes an effort of deploying a bug prediction tool in Google using 2 software projects that are very mature. They tried to answer 3 questions:
+
+**RQ1 Which bug prediction algorithm is preferred?**
+
+They made a study by doing interviews to developers and showing the results of Fixcache and Rahman algorithms and by the results, Rahman was better because it was showing up the most recent files. This is because developers are afraid of working on old files.
+
+**RQ2 What are the characteristics that a bug prediction algorithm should have?**
+
+They did discussions with Googlers and found out that the algorithm should:
+- Have actionable messages: The tool should give steps to fix the problem because developers are used to work in this way.
+- Obvious reasoning: The tool should show a strong, visible and clear reason of the problem. Developer tend to ignore false positives;
+- Bias towards the new: Developers are more concerned with new files that are causing real problems;
+
+**RQ3 Do developers change their behaviour with bug prediction results?**
+
+Based on the first answers, researchers changed the Rahman algorithm and used the formula we saw in the article "Bug prediction at Google" and called it Time-Weighted Risk (TWR). So, they deployed the tool for 3 months and evaluated the results by seeing how the tool reduced the time and cost of code reviews. 
+Well, the tool didn't worked well because:
+- People didn't knew how to fix the code (not having actionable messages);
+- The tools was flagging again and again files and developers didn't feel motivated to make more changes;
+- The tool was flagging more teams that didn't used the Google's most used Bug Tracking tool.
+Researchers concluded that, although the result wasn't very positive at Google, it may work better in another companies that have different development processes and that developers might be the wrong audience for bug prediction tools, so software quality staff would be more interested on this tools.
+
+**Conclusions:**
+- It's important not only to flag files but explain why and suggest action to users;
+- It should be easy to integrate bug prediction tools with the tools that the company is already using;
+- If we show developers flagged files that don't belong to them or are very old, they are afraid of making changes.
