@@ -91,3 +91,6 @@ Researchers concluded that, although the result wasn't very positive at Google, 
 - It's important not only to flag files but explain why and suggest action to users;
 - It should be easy to integrate bug prediction tools with the tools that the company is already using;
 - If we show developers flagged files that don't belong to them or are very old, they are afraid of making changes.
+
+# 5th November 2015
+Well, I didn't update this logbook since I started writing the first paper about this thesis... I have started in the last days the PDIS final report where the goal is to talk about related work.
