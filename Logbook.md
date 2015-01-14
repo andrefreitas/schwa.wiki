@@ -100,3 +100,6 @@ Today I writed the TWR model in the Related Work chapter and I found that I shou
 
 #12th November 2015
 I was thinking about the related work chapter and it's I reorganized in Realiability Models, Repository Mining, Similar Tools and Developers Behaviour. Still not satisfied with what I am going to write because there are papers I read that doesn't include here.
+
+#14th November 2015
+Started reading about Bugcache in the article "Predicting Faults from Cached History". This helped me to learn more about Fixcache too. One discussion that is presented in this article is the predictive power of cache-based solutions.
