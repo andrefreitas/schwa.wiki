@@ -92,14 +92,20 @@ Researchers concluded that, although the result wasn't very positive at Google, 
 - It should be easy to integrate bug prediction tools with the tools that the company is already using;
 - If we show developers flagged files that don't belong to them or are very old, they are afraid of making changes.
 
-# 5th November 2015
+# 5th January 2015
 Well, I didn't update this logbook since I started writing the first paper about this thesis... I have started in the last days the PDIS final report where the goal is to talk about related work.
 
-# 8th November 2015
+# 8th January 2015
 Today I writed the TWR model in the Related Work chapter and I found that I should talk too about Fixcache because it looks at source code and may solve some of the problems of the TWR model. Tomorrow I will write the section about minning Git repositories. Found an interesting article about writing as a native english speaker: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3935133/
 
-#12th November 2015
+#12th January 2015
 I was thinking about the related work chapter and it's I reorganized in Realiability Models, Repository Mining, Similar Tools and Developers Behaviour. Still not satisfied with what I am going to write because there are papers I read that doesn't include here.
 
-#14th November 2015
+#14th January 2015
 Started reading about Bugcache in the article "Predicting Faults from Cached History". This helped me to learn more about Fixcache too. One discussion that is presented in this article is the predictive power of cache-based solutions.
+
+#29th January 2015
+Started today developing the presentation for PDIS. Yesterday I had my last exam so I am now full time on this. 
+In research in development, in such an early stage it's hard to find a good architecture and plan for the project since a lot of bad things can happen: models that are good in theory but bad in practice.
+
+I was thinking about a good way of combining TWR and Fixcache, because TWR uses more concrete data and Fixcache assumption so maybe TWR can be a trust measure on the Fixcache cache.
