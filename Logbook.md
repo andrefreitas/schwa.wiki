@@ -124,3 +124,6 @@ Let's now write the final paper of PDIS!
 The only person in literature that talks about Change Classification it's Sung Kim and I found today a really good presentation called "Dealing with Noise in Defect Prediction" that explains how Change Classification works and how we can evaluate the performance of prediction models (slide 16).
 
 An article discusses approaches in Change Classification and explains it in detail "Classifying Software Changes: Clean or Buggy?" 
+
+#18th February 2015
+In the last weeks I have been writing the PDIS report and delivered it at 15th February. After resting 2 days from Carnival, I am starting today the Dissertation for real. 
