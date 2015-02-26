@@ -127,3 +127,31 @@ An article discusses approaches in Change Classification and explains it in deta
 
 #18th February 2015
 In the last weeks I have been writing the PDIS report and delivered it at 15th February. After resting 2 days from Carnival, I am starting today the Dissertation for real. 
+
+#26th February 2015 (Wednesday)
+Since 18th I have implemented an experimental version of Schwa that analyzes any repository and outputs metrics at the file granularity. Last Tuesday I had a meeting where I received some feedback about the report that is essencialy:
+- I need to structure the introduction better;
+- Use shorter sentences;
+- Talk about barinel in related work;
+- Reorganize the related work;
+- Make clear the goals, questions and hypothesis
+
+Regarding the tool, since Tuesday I am working in a technique for extracting differences at methods granularity from Java files in every commit. After thinking and thinking I have come with a simple algorithm (brief overview):
+
+```
+file_a = parse_file(a)
+file_b = parse_file(b)
+
+removed_methods = methods_a - methods_b
+added_methods = methods_b - methods_a
+modified_methods = ()
+
+for every method that exists both in file a and b:
+    if code_is_different(method_file_a, method_file_b): // Problem1: How to extract portions of code?
+        modified_methods.add(method)
+```
+
+Problem1: I am developing a way of extracting only the functions' code from Java, by defining a grammar using pyparsing. Then, I simply use difflib to compute if there are differences.
+
+By analyzing at each commit, the speed of executing the extraction will decrease, but is something that we cannot do much about it.
+
