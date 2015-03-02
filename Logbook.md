@@ -155,3 +155,9 @@ Problem1: I am developing a way of extracting only the functions' code from Java
 
 By analyzing at each commit, the speed of executing the extraction will decrease, but is something that we cannot do much about it.
 
+#2nd March 2015
+Today I have come with a simple and efficient way of representing diffs of any granularity. I created three classes: Diff, DiffClass, DiffMethod and DiffFile. For each type of diff, we activate the most convenient flag: renamed, modified, added or removed.
+
+I finish the first working version of my Java Parser and I am integrating now with the new diff model in the extractor. There are still some unsolved issues:
+* How to manage functions overloading? (I only have a partial and not efficient solution)
+* How to detect renamed classes and methods? (I only have a partial and not efficient solution)
