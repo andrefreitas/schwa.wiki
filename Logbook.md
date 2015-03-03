@@ -161,3 +161,8 @@ Today I have come with a simple and efficient way of representing diffs of any g
 I finish the first working version of my Java Parser and I am integrating now with the new diff model in the extractor. There are still some unsolved issues:
 * How to manage functions overloading? (I only have a partial and not efficient solution)
 * How to detect renamed classes and methods? (I only have a partial and not efficient solution)
+
+#3rd March 2015
+Good news and bad new: I made the method granularity possible but because I am using a parser to compare the code of all the methods in class, the extraction is now tremendously slow! I need to find a way of interpreting diff informations and only analyze changed code. I changed the way Analytics are display using now classes instead of Dictionaries (they say it is more efficient) making the code more expressive.
+
+Important things to do also: Documenting the code and implement Unit Tests with 100% code coverage. Programming without TDD is not the same.
