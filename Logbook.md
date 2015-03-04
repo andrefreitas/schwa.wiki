@@ -166,3 +166,11 @@ I finish the first working version of my Java Parser and I am integrating now wi
 Good news and bad new: I made the method granularity possible but because I am using a parser to compare the code of all the methods in class, the extraction is now tremendously slow! I need to find a way of interpreting diff informations and only analyze changed code. I changed the way Analytics are display using now classes instead of Dictionaries (they say it is more efficient) making the code more expressive.
 
 Important things to do also: Documenting the code and implement Unit Tests with 100% code coverage. Programming without TDD is not the same.
+
+#4nd March 2015
+Today I had a meeting with Rui Abreu to talk about the status of development. Although we achieved the method granularity, the Java Parsing is not efficient and it is taking too much time just to analyze diffs between 2 versions of a file. Rui also explained me how Schwa is going to integrate with Crowbar: P(C) and P(C | A).
+
+The main goals for the next weeks are:
+* Find a way of analyzing diffs very fast
+* Find a probability model that receives as input the metrics: F(fixes, authors, twr, revisions)
+
