@@ -174,3 +174,5 @@ The main goals for the next weeks are:
 * Find a way of analyzing diffs very fast
 * Find a probability model that receives as input the metrics: F(fixes, authors, twr, revisions)
 
+Alexandre gave an idea about how to guess the component from the line number: annotate the AST with the line number.
+    
