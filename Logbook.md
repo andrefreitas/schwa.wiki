@@ -176,3 +176,5 @@ The main goals for the next weeks are:
 
 Alexandre gave an idea about how to guess the component from the line number: annotate the AST with the line number.
     
+#5nd March 2015
+Today I solved two things that seemed to be kind of impossible: created and implemented a technique to parse methods and their lines range (e.g. [1,10,API.run()]) and a technique to extract sequence of diffs (2,30,+). I am not supporting nested classes at the moment. Also, I am forcing myself to use TDD!
