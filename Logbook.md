@@ -178,3 +178,11 @@ Alexandre gave an idea about how to guess the component from the line number: an
     
 #5nd March 2015
 Today I solved two things that seemed to be kind of impossible: created and implemented a technique to parse methods and their lines range (e.g. [1,10,API.run()]) and a technique to extract sequence of diffs (2,30,+). I am not supporting nested classes at the moment. Also, I am forcing myself to use TDD!
+
+#9th March 2015
+Finished JavaParser.diff() with the new changed sequences techniques and implemented the probability model. To compute the defect probability of each component, the tool now spends more time (45% defect computation). 
+Since I need to easy understand the analytics, I started building today the Sunburst interface using d3js:
+* http://bl.ocks.org/kerryrodden/477c1bfb081b783f80ad
+* http://bl.ocks.org/kerryrodden/7090426
+
+We are discussing with David Loo the probability model.
