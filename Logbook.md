@@ -186,3 +186,6 @@ Since I need to easy understand the analytics, I started building today the Sunb
 * http://bl.ocks.org/kerryrodden/7090426
 
 We are discussing with David Loo the probability model.
+
+#10th March 2015
+Changed how the defect probability is calculated: TWR for all metrics and weighted average of their probabilities. TWR is converted to probability using a modified exponential function. BUT, we need to train the parameters of this probability model with Machine Learning Techniques. That's why I started today learning the Stanford Course on Machine Learning. Hope to see some new ideas in the next days. 
