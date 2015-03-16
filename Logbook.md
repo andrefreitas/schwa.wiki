@@ -200,3 +200,7 @@ Had a meeting with Rui and Alex. We discussed a possible way of calculating the 
 Investigated today about Fuzzy Clustering and got not practical results and examples. Found scikit for Python and a good map to choose the right technique: http://scikit-learn.org/stable/tutorial/machine_learning_map/ Linear SVM are supposed to be adequate to our dataset but after training, the results are biased: 0,73, 0.72 probability ?? 
 
 Wondering now if our dataset is bad? We need to use feature selection :/ I have ploted to see if there are some clusters and I got this nightmare: https://files.slack.com/files-pri/T028BEFR1-F0417SF1Y/dataset.png
+
+#16th March 2015
+Today I was focused in writing Unit Tests for the Git Extractor and making it running smoothly in Travis CI. 
+Regarding the Defect Probability Model, I believe that statistical correlation is the best way. Found that sometimes there is a correlation about fixes and authors and other times not..
