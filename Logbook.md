@@ -213,3 +213,6 @@ Found that Fixes and Revisions have a stronger correlation but still in doubt ab
 
 #18th March 2015
 Implemented the experimental defect probability model with the weighted average of Revisions, Authors and Fixes TWR. I have written too unit tests for the Schwa Analysis and fixed the Anonymous classes bug.
+
+#19th March 2015
+Now results are represented in a Sunburst chart. Is very easy now to evaluate the results and improve the defect prediction module. I also configured the project to be a Python CLI program and be easily distributed.
