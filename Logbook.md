@@ -216,3 +216,6 @@ Implemented the experimental defect probability model with the weighted average 
 
 #19th March 2015
 Now results are represented in a Sunburst chart. Is very easy now to evaluate the results and improve the defect prediction module. I also configured the project to be a Python CLI program and be easily distributed.
+
+#20th March 2015
+Commented Python Code with PSF and Google code conventions.
