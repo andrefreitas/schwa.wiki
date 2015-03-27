@@ -219,3 +219,11 @@ Now results are represented in a Sunburst chart. Is very easy now to evaluate th
 
 #20th March 2015
 Commented Python Code with PSF and Google code conventions.
+
+#23-27th March 2015
+This week was abnormal and things didn't go well but we are always learning. I started the Crowbar integration but first, I took 5 days to be able to build in my Mac due a bug in Java Scanner for Locales. I have learned important things this week:
+- Software documentation is important and must be an habit. We never know when someone is going to need to use our code;
+- Understand the kind of involvement developers have in a project and see if when they are helping you, they are doing because they want and not feel obligated;
+- If we are integrating our Software project with existing code, make sure you understand that code as soon as the project start;
+
+I have improved Schwa documentation and I will force myself to create a habit of updating it in a weekly basis. Next Week I am in Easter vacations without computers to clear my mind and return to make amazing things.
