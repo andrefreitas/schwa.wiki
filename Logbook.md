@@ -227,3 +227,10 @@ This week was abnormal and things didn't go well but we are always learning. I s
 - If we are integrating our Software project with existing code, make sure you understand that code as soon as the project start;
 
 I have improved Schwa documentation and I will force myself to create a habit of updating it in a weekly basis. Next Week I am in Easter vacations without computers to clear my mind and return to make amazing things.
+
+#7-10th April 2015
+This week I finally found a way of solving the parsing problem. I studied how Plyj worked and modified it to annotate line ranges of classes and methods. It is working! I am currently updating this changes in others layers: Extraction, Parsing, Analysis.
+
+I had a meeting with Rui Maranhão and the work plan is: Parser, Integrate with Crowbar and Machine Learning.
+
+I had an health problem this week and visited 2 companies so I didn't dedicated the usual time: next week will be better.
