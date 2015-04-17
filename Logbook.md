@@ -236,7 +236,7 @@ I had a meeting with Rui Maranhão and the work plan is: Parser, Integrate with 
 I had an health problem this week and visited 2 companies so I didn't dedicated the usual time: next week will be better.
 
 #13-17th April 2015
-Finished the Java Parses this week and had a meeting with Rui and Alex. Next goals are:
+Finished the Java Parser this week and had a meeting with Rui and Alex. Next goals are:
 - Integrate with crowbar
 - Change features weight and see the impact in Fault Localization
 - Evaluate features weight by testing with a lot of repositories
