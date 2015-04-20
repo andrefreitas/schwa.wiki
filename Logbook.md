@@ -241,3 +241,7 @@ Finished the Java Parser this week and had a meeting with Rui and Alex. Next goa
 - Change features weight and see the impact in Fault Localization
 - Evaluate features weight by testing with a lot of repositories
 - Use churn as a feature
+
+#20th April 2015
+- Improved bug fixing detection
+- Worked in distributing with Pypi. Don't use cx_freeze: it sucks and is buggy
