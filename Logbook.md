@@ -245,3 +245,7 @@ Finished the Java Parser this week and had a meeting with Rui and Alex. Next goa
 #20th April 2015
 - Improved bug fixing detection
 - Worked in distributing with Pypi. Don't use cx_freeze: it sucks and is buggy
+
+#21th April 2015
+- Fixed a Windows Bug with MP - disabled MP because Windows does not fork()
+- Started integration with Crowbar. Schwa analysis should be on the agent in premain
