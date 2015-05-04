@@ -249,3 +249,6 @@ Finished the Java Parser this week and had a meeting with Rui and Alex. Next goa
 #21th April 2015
 - Fixed a Windows Bug with MP - disabled MP because Windows does not fork()
 - Started integration with Crowbar. Schwa analysis should be on the agent in premain
+
+#27-30th April 2015
+- Integrated Schwa with Crowbar as a CMD driver
