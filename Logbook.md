@@ -252,3 +252,9 @@ Finished the Java Parser this week and had a meeting with Rui and Alex. Next goa
 
 #27-30th April 2015
 - Integrated Schwa with Crowbar as a CMD driver
+
+#4-8th May 2015
+- Refactored some code in Crowbar
+- Defined the experiments for the next weeks
+- Deadline for experiments: 22 May
+- Deadline for report: 12 June
