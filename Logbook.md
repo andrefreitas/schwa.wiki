@@ -263,7 +263,7 @@ Finished the Java Parser this week and had a meeting with Rui and Alex. Next goa
 - Started implementing the Feature Weight Learner
 
 # 12th May 2015
-I have finished the Feature Weight Learner. I have put BITS_PRECISION, POPULATION and GENERATIONS as params to test if the best candidates fit. For the sake of performance I am using file granularity. The results are the same as we had when tried to use Support Vector Machines and plot fixes TWRs in a Scatter: features weights are random.
+I have finished the Feature Weight Learner. I have put BITS_PRECISION, POPULATION and GENERATIONS as params to manipulate for getting better results. For the sake of performance I am using file granularity. The results are the same as we had when tried to use Support Vector Machines and plot fixes TWRs in a Scatter: features weights are random.
 
 To output learning results, use the learning option "-l":
 
