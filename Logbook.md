@@ -263,5 +263,16 @@ Finished the Java Parser this week and had a meeting with Rui and Alex. Next goa
 - Started implementing the Feature Weight Learner
 
 # 12th May 2015
-I have finished the Feature Weight Learner. I have put BITS_PRECISION, POPULATION and GENERATIONS as params to test if the best candidates fit. For the sake of performance I am using file granularity. The results are the same as we had when tried to use Support Vector Machines and plot fixes TWRs in a Scatter: features weights are random
+I have finished the Feature Weight Learner. I have put BITS_PRECISION, POPULATION and GENERATIONS as params to test if the best candidates fit. For the sake of performance I am using file granularity. The results are the same as we had when tried to use Support Vector Machines and plot fixes TWRs in a Scatter: features weights are random.
 
+To output learning results, use the learning option "-l":
+
+```shell
+schwa libcrowbar -l --commits 2
+{'fixes': 0.14285714285714285, 'authors': 0.8571428571428571, 'revisions': 0.0}
+
+schwa libcrowbar -l --commits 2
+{'revisions': 0.5714285714285714, 'authors': 0.0, 'fixes': 0.42857142857142855}
+```
+
+The learner may be stuck in a local optimum, GA are not suited for this problems or so far we cannot generalize Feature Weights as we expected.
