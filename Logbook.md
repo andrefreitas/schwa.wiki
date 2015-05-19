@@ -280,4 +280,3 @@ The learner may be stuck in a local optimum, GA are not suited for this problems
 # 13th and 14th May 2015
 - Improved Feature Weight Learner
 - Build a presentation about Schwa
-- Waiting for supervisors........
