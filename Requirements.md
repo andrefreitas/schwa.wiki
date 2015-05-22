@@ -1,4 +1,3 @@
-# Requirements
 ## 1. Glossary
 Term  | Description
 ------------- | -------------
