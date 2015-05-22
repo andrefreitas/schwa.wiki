@@ -7,3 +7,5 @@ You can view [the slides here.](https://docs.google.com/presentation/d/1ABXt0JNh
 
 ## Artifacts
 * [Logbook](logbook)
+* [Architecture](Architecture)
+* [Requirements](Requirements)
