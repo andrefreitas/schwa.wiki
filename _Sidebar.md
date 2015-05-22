@@ -1,0 +1,1 @@
+[Travis](https://travis-ci.org/andrefreitas/schwa)
