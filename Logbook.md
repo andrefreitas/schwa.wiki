@@ -280,3 +280,7 @@ The learner may be stuck in a local optimum, GA are not suited for this problems
 # 13th and 14th May 2015
 - Improved Feature Weight Learner
 - Build a presentation about Schwa
+
+# 18th to 22th May 2015
+- Added constraints to the Feature Weight Learner and now I am having better results.
+- Revisions is the feature with the most weight but sometimes Fixes is the one. Maybe different scenarios?
