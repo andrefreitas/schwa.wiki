@@ -1,5 +1,5 @@
 # Schwa
-Schwa is a tool that analyzes GIT Repositories and estimates the defect probability of Software components to help developers focusing their resources to fix bugs where they really are.
+Schwa is a tool that analyzes GIT Repositories and estimates the defect probability of Software components to help developers focusing their resources to fix bugs where they really are. It
 
 ## How it works?
 We have build a presentation that explains the scientific principles used and the most important algorithms. 
