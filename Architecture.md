@@ -1,4 +1,3 @@
-# Architecture report
 ## 1. Glossary
 Term  | Description
 ------------- | -------------
