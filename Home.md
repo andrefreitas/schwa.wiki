@@ -9,3 +9,8 @@ You can view [the slides here.](https://docs.google.com/presentation/d/1ABXt0JNh
 * [Logbook](logbook)
 * [Architecture](Architecture)
 * [Requirements](Requirements)
+
+## Contributors
+* [André Freitas](https://github.com/andrefreitas) - Developer
+* [Rui Maranhão](https://github.com/ruimaranhao) - Supervisor
+* [Alexandre Perez](https://github.com/aperez) - Co-supervisor
