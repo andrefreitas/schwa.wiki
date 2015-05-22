@@ -1,4 +1,3 @@
-# Features weights learning
 In Schwa we use fixes, authors and revisions metrics to estimate defect probabilities in Software components(files, classes, methods). The problem is that we need to find the weights of these features.
 
 ## We need your help!
