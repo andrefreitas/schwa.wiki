@@ -285,3 +285,6 @@ The learner may be stuck in a local optimum, GA are not suited for this problems
 - Added constraints to the Feature Weight Learner and now I am having better results.
 - Revisions is the feature with the most weight but sometimes Fixes is the one. Maybe different scenarios?
 - Threats to validity in Features Weight Learner: repos with only one contributor
+
+# 25th to 29th May 2015
+- Implemented Diagnostic Cost in Crowbar
