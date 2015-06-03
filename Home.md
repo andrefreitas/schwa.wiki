@@ -11,6 +11,7 @@ You can view [the slides here.](https://docs.google.com/presentation/d/1ABXt0JNh
 * [Logbook](logbook)
 * [Architecture](Architecture)
 * [Requirements](Requirements)
+* [Experiments](Experiments)
 
 ## Contributors
 * [André Freitas](https://github.com/andrefreitas) - Developer
