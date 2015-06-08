@@ -111,8 +111,8 @@ The diagnostic cost can be described as the average distance a faulty component 
 
 ## github/joda-time
 ### Changes
-| Commit | Description |  
-|--------|-------------|
+| Commit | Message | Description |  
+|--------|-------------|-------------|
 |8207a55 | Added a defect in DateTime.java in withZoneRetainfields()|
 |74149c0 | Added a defect in Duration.java in minus()|
 |74149c0 | Fixed withZoneRetainfields() bug|
