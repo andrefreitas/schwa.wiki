@@ -113,9 +113,9 @@ The diagnostic cost can be described as the average distance a faulty component 
 ### Changes
 | Commit | Message | Description |  
 |--------|-------------|-------------|
-|8207a55 | Added a defect in DateTime.java in withZoneRetainfields()|
-|74149c0 | Added a defect in Duration.java in minus()|
-|74149c0 | Fixed withZoneRetainfields() bug|
+|8207a55 | Introduced a bug | Added a defect in DateTime.java in withZoneRetainfields()|
+|74149c0 | Inserted a bug| Added a defect in Duration.java in minus()|
+|22a5f71 | Fixed withZoneRetainFields bug | Fixed withZoneRetainfields() bug|
 
 8207a55
 ```patch
@@ -154,3 +154,34 @@ features_weights: # sum must be 1
   authors: 0.25
 ```
 
+### Ranks
+
+#### Rank #1
+- **Schwa:** Priors and Goodness 
+- **Commit:** 74149c0 
+- **Diagnostic Cost:** 0
+
+| Position | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:joda:time:DateTime:withZoneRetainFields**| 1 |
+| 2 | **root:org:joda:time:Duration:minus**| 0.639099 |
+| 3 | root:org:joda:time:Duration:withDurationAdded| 0.360901 |
+| 4 | root:org:joda:time:base:AbstractInstant:getZone | 5.4210100000000063E-20 |
+| 5 | root:org:joda:time:DateTimeUtils:getZone| 4.701980000000005E-38 |
+| 6 | root:org:joda:time:base:BaseDuration:getMillis| 1.40861E-39 |
+
+#### Rank #2
+- **Schwa:** Priors
+- **Commit:** 74149c0 
+- **Diagnostic Cost:** 0
+
+| Position | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:joda:time:DateTime:withZoneRetainFields**| 0.9999372096770744 |
+| 2 | **root:org:joda:time:Duration:minus**| 0.6307680000144925 |
+| 3 | root:org:joda:time:Duration:withDurationAdded| 0.3692318175002146 |
+| 4 | root:org:joda:time:base:AbstractInstant:getZone | 6.28238727E-5 |
+| 5 | root:org:joda:time:DateTimeUtils:getZone| 1.4707116000000003E-11 |
+| 6 | root:org:joda:time:base:BaseDuration:getMillis|  7.44267E-14 |
+| 6 | root:org:joda:time:base:BaseDuration:getMillis|  7.44267E-14 |
+| 6 | root:org:joda:time:base:BaseDuration:getMillis|  7.44267E-14 |
