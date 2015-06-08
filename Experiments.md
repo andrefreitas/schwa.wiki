@@ -300,6 +300,7 @@ features_weights: # sum must be 1
 - **Schwa:** Priors and Goodnesses 
 - **Commit:** 1bc2e2d
 - **Diagnostic Cost:** 6
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
