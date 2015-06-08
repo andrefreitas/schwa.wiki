@@ -329,3 +329,15 @@ features_weights: # sum must be 1
 | 6 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.10164503999999999 |
 | 7 | root:org:jboss:cdi:tck:util:Timer:clearStopConditions| 0.07327110100000003 |
 | 8 | **root:org:jboss:cdi:tck:util:ActionSequence:toString** | 0.03731706 |
+
+#### Rank #4
+- **Schwa:** None
+- **Commit:** 1bc2e2d
+- **Diagnostic Cost:** 0
+- **Configuration:** #1
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:jboss:cdi:tck:util:ActionSequence:toString**| 0.46210460000000003 |
+| 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor| 0.32066443000000006 |
+| 3 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence | 0.13764563 |
