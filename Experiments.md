@@ -353,17 +353,23 @@ features_weights: # sum must be 1
 #### Rank #5
 - **Schwa:** Both
 - **Commit:** 1bc2e2d
-- **Diagnostic Cost:** 7
+- **Diagnostic Cost:** 6
 - **Configuration:** #2
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
-| 1 | root:org:jboss:cdi:tck:util:ActionSequence:getData| 0.9203063402 |
-| 2 | root:org:jboss:cdi:tck:util:Timer:start | 0.2822266820000001 |
-| 3 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.2822266820000001 |
-| 4 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:getTestTimeoutFactor | 0.0705567322 |
-| 5 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.0705567322 |
-| 6 | root:org:jboss:cdi:tck:util:Timer:reset | 0.0705567322 |
-| 7 | root:org:jboss:cdi:tck:util:Timer:clearStopConditions | 0.0705567322 |
-| 8 | **root:org:jboss:cdi:tck:util:ActionSequence:toString** | 0.05513941014 |
-| 9 | root:org:jboss:cdi:tck:impl:ConfigurationFactory:get | 0.008819586880000002 |
+| 1 | root:org:jboss:cdi:tck:util:ActionSequence:getData | 0.9203061599999998 |
+| 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor | 0.4671532299999999 |
+| 3 | root:org:jboss:cdi:tck:util:Timer:start | 0.11678830579999999 |
+| 4 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.11678830579999999 |
+| 5 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:getTestTimeoutFactor | 0.058394157799999985 |
+| 6 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.058394157799999985 |
+| 7 | **root:org:jboss:cdi:tck:util:ActionSequence:toString** | 0.05513951799999999 |
+| 8 | root:org:jboss:cdi:tck:util:Timer:reset | 0.029197125439999996 |
+| 9 | root:org:jboss:cdi:tck:util:Timer:clearStopConditions | 0.029197125439999996 |
+| 10 | root:org:jboss:cdi:tck:impl:ConfigurationFactory:get | 0.007299266660000002 |
+| 11 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence | 0.0068924418 |
+| 12 | root:org:jboss:cdi:tck:util:ActionSequence:reset | 0.0034462169000000005 |
+| 13 | root:org:jboss:cdi:tck:util:ActionSequence:addAction | 0.0034462169000000005 |
+| 14 | root:org:jboss:cdi:tck:util:ActionSequence:add | 2.1538901999999997E-4 |
+| 15 | root:org:jboss:cdi:tck:util:ActionSequence:checkStringValue | 2.1538901999999997E-4 |
