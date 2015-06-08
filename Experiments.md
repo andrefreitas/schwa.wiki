@@ -351,7 +351,7 @@ features_weights: # sum must be 1
 | 3 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence | 0.13764563 |
 
 #### Rank #5
-- **Schwa:** Both
+- **Schwa:** Priors and Goodnesses
 - **Commit:** 1bc2e2d
 - **Diagnostic Cost:** 6
 - **Configuration:** #2
