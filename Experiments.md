@@ -284,3 +284,19 @@ features_weights: # sum must be 1
 | 3 | root:org:jboss:cdi:tck:util:Timer:start | 0.11678837799999997 |
 | 4 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.11678837799999997 |
 | 5 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence| 0.08402056899999999 |
+
+#### Rank #2
+- **Schwa:** Priors and Goodnesses 
+- **Commit:** 1bc2e2d
+- **Diagnostic Cost:** 6
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | root:org:jboss:cdi:tck:util:ActionSequence:getData | 0.9203061599999998 |
+| 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor | 0.4671532299999999 |
+| 3 | root:org:jboss:cdi:tck:util:Timer:start | 0.11678830579999999 |
+| 4 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.11678830579999999 |
+| 5 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:getTestTimeoutFactor| 0.058394157799999985 |
+| 6 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.058394157799999985 |
+| 7 | **root:org:jboss:cdi:tck:util:ActionSequence:toString**| 0.05513951799999999 |
+| 8 | root:org:jboss:cdi:tck:util:Timer:reset| 0.029197125439999996 |
