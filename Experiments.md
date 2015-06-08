@@ -108,3 +108,47 @@ The following tables are the results of running the Genetic Algorithm in a varie
 
 # Crowbar Diagnostic Cost (RQ2)
 The diagnostic cost can be described as the average distance a faulty component is from the top of the rank. It is the average because components with the same score can change their positions on the rank, if you run Crowbar multiple times.
+
+## github/joda-time
+### Changes
+| Commit | Description |  
+|--------|-------------|
+|8207a55 | Added a defect in DateTime.java in withZoneRetainfields()|
+|74149c0 | Added a defect in Duration.java in minus()|
+|74149c0 | Fixed withZoneRetainfields() bug|
+
+```patch
+     public DateTime withZoneRetainFields(DateTimeZone newZone) {
+         newZone = DateTimeUtils.getZone(newZone);
+         DateTimeZone originalZone = DateTimeUtils.getZone(getZone());
+-        if (newZone == originalZone) {
++        if (newZone != originalZone) {
+             return this;
+         }
+```
+
+```patch
+       public Duration minus(long amount) {
+-        return withDurationAdded(amount, -1);
++        return withDurationAdded(amount, -2);
+     }
+
+   public Duration minus(ReadableDuration amount) {
+-        if (amount == null) {
++        if (amount != null) {
+             return this;
+         }
+         return withDurationAdded(amount.getMillis(), -1);
+     }
+```
+
+
+
+### Schwa configuration
+```yaml
+commits: 20 # maximum commits
+features_weights: # sum must be 1
+  revisions: 0.25
+  fixes: 0.5
+  authors: 0.25
+```
