@@ -6,7 +6,7 @@ Schwa is created in a context of research therefore, we must validate our hypoth
 Considering that Schwa outputs a rank, our goal is to compute a probability from Revisions, Fixes and Authors tracked information, so that faulty components have more defect probability that non-faulty components. We call this the distance. By using, Genetic Algorithms, we encoded an individual as {RevisionsWeight, FixesWeight, AuthorsWeight} and the fitness function is distance({RevisionsWeight, FixesWeight, AuthorsWeight}}.
 
 ## Results
-The bits precision is 3 and the number of generations is 40.
+The following tables are the results of running the Genetic Algorithm in a variety of projects, from Open Source to enterprise. The bits precision is 3 and the number of generations is 40. Be aware that, solutions with fitness=0 are not trustable, because they can have more than one solution (individuals) that are 0.
 
 ### andrefreitas/schwa
 | Commits | Revisions | Fixes | Authors | Fitnesss |
