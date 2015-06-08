@@ -157,9 +157,9 @@ features_weights: # sum must be 1
 ### Ranks
 
 #### Rank #1
-- **Schwa:** Priors and Goodness 
+- **Schwa:** Priors and Goodnesses 
 - **Commit:** 74149c0 
-- **Diagnostic Cost:** 0
+- **Diagnostic Cost:** 1
 
 | Position | Component | Probability |
 |--------|-------------|-------------|
@@ -173,7 +173,7 @@ features_weights: # sum must be 1
 #### Rank #2
 - **Schwa:** Priors
 - **Commit:** 74149c0 
-- **Diagnostic Cost:** 0
+- **Diagnostic Cost:** 1
 
 | Position | Component | Probability |
 |--------|-------------|-------------|
@@ -183,5 +183,65 @@ features_weights: # sum must be 1
 | 4 | root:org:joda:time:base:AbstractInstant:getZone | 6.28238727E-5 |
 | 5 | root:org:joda:time:DateTimeUtils:getZone| 1.4707116000000003E-11 |
 | 6 | root:org:joda:time:base:BaseDuration:getMillis|  7.44267E-14 |
-| 6 | root:org:joda:time:base:BaseDuration:getMillis|  7.44267E-14 |
-| 6 | root:org:joda:time:base:BaseDuration:getMillis|  7.44267E-14 |
+| 7 | root:org:joda:time:chrono:ZonedChronology:ZonedDateTimeField:set|  7.44267E-14 |
+| 8 | root:org:joda:time:base:AbstractDateTime:toString|  8.980517E-302 |
+| 9 | root:org:joda:time:base:AbstractInstant:toString|  1.7201304E-309 |
+
+#### Rank #3
+- **Schwa:** Goodnesses
+- **Commit:** 74149c0 
+- **Diagnostic Cost:** 1
+
+| Position | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:joda:time:DateTime:withZoneRetainFields**| 1 |
+| 2 | **root:org:joda:time:Duration:minus**| 0.998567 |
+| 3 | root:org:joda:time:Duration:withDurationAdded| 0.00143313 |
+| 4 | root:org:joda:time:base:AbstractInstant:getZone | 5.421009030000009E-20 |
+| 5 | root:org:joda:time:DateTimeUtils:getZone| 4.701978560000008E-38 |
+| 6 | root:org:joda:time:base:BaseDuration:getMillis|  2.20089E-39 |
+
+#### Rank #4
+- **Schwa:** Priors and Goodnesses
+- **Commit:** 22a5f71 
+- **Diagnostic Cost:** 0
+
+| Position | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:joda:time:Duration:minus**| 0.637027 |
+| 2 | root:org:joda:time:Duration:withDurationAdded| 0.362973 |
+| 3 | root:org:joda:time:base:BaseDuration:getMillis| 1.40404E-39 |
+
+#### Rank #5
+- **Schwa:** Goodnesses
+- **Commit:** 22a5f71 
+- **Diagnostic Cost:** 0
+
+| Position | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:joda:time:Duration:minus**| 0.998552 |
+| 2 | root:org:joda:time:Duration:withDurationAdded| 0.00144786 |
+| 3 | root:org:joda:time:base:BaseDuration:getMillis| 2.20086E-39 |
+
+#### Rank #6
+- **Schwa:** Priors
+- **Commit:** 22a5f71 
+- **Diagnostic Cost:** 1
+
+| Position | Component | Probability |
+|--------|-------------|-------------|
+| 1 | root:org:joda:time:Duration:withDurationAdded| 0.62267 |
+| 2 | **root:org:joda:time:Duration:minus**| 0.377321 |
+| 3 | root:org:joda:time:base:BaseDuration:getMillis| 5.37537E-13 |
+
+#### Rank #7
+- **Schwa:** None
+- **Commit:** 22a5f71 
+- **Diagnostic Cost:** 0
+
+| Position | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:joda:time:Duration:minus**| 0.995796 |
+| 2 | root:org:joda:time:Duration:withDurationAdded| 0.00418174 |
+| 3 | root:org:joda:time:base:BaseDuration:getMillis| 1.41862E-12 |
+
