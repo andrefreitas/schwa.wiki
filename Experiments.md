@@ -117,6 +117,7 @@ The diagnostic cost can be described as the average distance a faulty component 
 |74149c0 | Added a defect in Duration.java in minus()|
 |74149c0 | Fixed withZoneRetainfields() bug|
 
+8207a55
 ```patch
      public DateTime withZoneRetainFields(DateTimeZone newZone) {
          newZone = DateTimeUtils.getZone(newZone);
@@ -126,7 +127,7 @@ The diagnostic cost can be described as the average distance a faulty component 
              return this;
          }
 ```
-
+74149c0
 ```patch
        public Duration minus(long amount) {
 -        return withDurationAdded(amount, -1);
@@ -152,3 +153,4 @@ features_weights: # sum must be 1
   fixes: 0.5
   authors: 0.25
 ```
+
