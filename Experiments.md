@@ -245,3 +245,42 @@ features_weights: # sum must be 1
 | 2 | root:org:joda:time:Duration:withDurationAdded| 0.00418174 |
 | 3 | root:org:joda:time:base:BaseDuration:getMillis| 1.41862E-12 |
 
+
+## github/cdi-tck
+### Changes
+| Commit | Message | Description |  
+|--------|-------------|-------------|
+|1bc2e2d| Added bug | Added a defect in ActionSequence.java toString() method|
+
+1bc2e2d
+```patch
+         @Override
+     public String toString() {
+-        return String.format("ActionSequence [name=%s, data=%s]", name, getData());
++        return String.format("ActionSequenc [name=%s, data=%s]", name, getData());
+     }
+ 
+```
+### Schwa configuration
+```yaml
+commits: 20 # maximum commits
+features_weights: # sum must be 1
+  revisions: 0.15
+  fixes: 0.70
+  authors: 0.15
+```
+
+### Ranks
+
+#### Rank #1
+- **Schwa:** Goodnesses 
+- **Commit:** 1bc2e2d
+- **Diagnostic Cost:** 0
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:jboss:cdi:tck:util:ActionSequence:toString**| 0.6721647100000001 |
+| 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor| 0.4671534600000001 |
+| 3 | root:org:jboss:cdi:tck:util:Timer:start | 0.11678837799999997 |
+| 4 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.11678837799999997 |
+| 5 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence| 0.08402056899999999 |
