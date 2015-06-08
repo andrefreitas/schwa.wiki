@@ -197,8 +197,8 @@ features_weights: # sum must be 1
 | 1 | **root:org:joda:time:DateTime:withZoneRetainFields**| 1 |
 | 2 | **root:org:joda:time:Duration:minus**| 0.998567 |
 | 3 | root:org:joda:time:Duration:withDurationAdded| 0.00143313 |
-| 4 | root:org:joda:time:base:AbstractInstant:getZone | 5.421009030000009E-20 |
-| 5 | root:org:joda:time:DateTimeUtils:getZone| 4.701978560000008E-38 |
+| 4 | root:org:joda:time:base:AbstractInstant:getZone | 5.421E-20 |
+| 5 | root:org:joda:time:DateTimeUtils:getZone| 4.702E-38 |
 | 6 | root:org:joda:time:base:BaseDuration:getMillis|  2.20089E-39 |
 
 #### Rank #4
