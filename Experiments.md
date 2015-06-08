@@ -105,3 +105,6 @@ The following tables are the results of running the Genetic Algorithm in a varie
 |5        |0.1429    |0.5714|0.2857  |0     |
 |50       |0.2857|0.2857|0.4286  |0     |
 |100      |0.1429    |0.7143 |0.1429  |-0.3247 |
+
+# Crowbar Diagnostic Cost (RQ2)
+The diagnostic cost can be described as the average distance a faulty component is from the top of the rank. It is the average because components with the same score can change their positions on the rank, if you run Crowbar multiple times.
