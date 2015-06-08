@@ -146,6 +146,7 @@ The diagnostic cost can be described as the average distance a faulty component 
 
 
 ### Schwa configuration
+#### Configuration #1
 ```yaml
 commits: 20 # maximum commits
 features_weights: # sum must be 1
@@ -160,6 +161,7 @@ features_weights: # sum must be 1
 - **Schwa:** Priors and Goodnesses 
 - **Commit:** 74149c0 
 - **Diagnostic Cost:** 1
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
@@ -174,6 +176,7 @@ features_weights: # sum must be 1
 - **Schwa:** Priors
 - **Commit:** 74149c0 
 - **Diagnostic Cost:** 1
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
@@ -191,6 +194,7 @@ features_weights: # sum must be 1
 - **Schwa:** Goodnesses
 - **Commit:** 74149c0 
 - **Diagnostic Cost:** 1
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
@@ -205,6 +209,7 @@ features_weights: # sum must be 1
 - **Schwa:** Priors and Goodnesses
 - **Commit:** 22a5f71 
 - **Diagnostic Cost:** 0
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
@@ -216,6 +221,7 @@ features_weights: # sum must be 1
 - **Schwa:** Goodnesses
 - **Commit:** 22a5f71 
 - **Diagnostic Cost:** 0
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
@@ -227,6 +233,7 @@ features_weights: # sum must be 1
 - **Schwa:** Priors
 - **Commit:** 22a5f71 
 - **Diagnostic Cost:** 1
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
@@ -238,6 +245,7 @@ features_weights: # sum must be 1
 - **Schwa:** None
 - **Commit:** 22a5f71 
 - **Diagnostic Cost:** 0
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
@@ -262,6 +270,7 @@ features_weights: # sum must be 1
  
 ```
 ### Schwa configuration
+#### Configuration #1
 ```yaml
 commits: 20 # maximum commits
 features_weights: # sum must be 1
@@ -276,6 +285,7 @@ features_weights: # sum must be 1
 - **Schwa:** Goodnesses 
 - **Commit:** 1bc2e2d
 - **Diagnostic Cost:** 0
+- **Configuration:** #1
 
 | Pos | Component | Probability |
 |--------|-------------|-------------|
@@ -284,6 +294,7 @@ features_weights: # sum must be 1
 | 3 | root:org:jboss:cdi:tck:util:Timer:start | 0.11678837799999997 |
 | 4 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.11678837799999997 |
 | 5 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence| 0.08402056899999999 |
+
 
 #### Rank #2
 - **Schwa:** Priors and Goodnesses 
@@ -300,3 +311,20 @@ features_weights: # sum must be 1
 | 6 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.058394157799999985 |
 | 7 | **root:org:jboss:cdi:tck:util:ActionSequence:toString**| 0.05513951799999999 |
 | 8 | root:org:jboss:cdi:tck:util:Timer:reset| 0.029197125439999996 |
+
+#### Rank #3
+- **Schwa:** Priors
+- **Commit:** 1bc2e2d
+- **Diagnostic Cost:** 8
+- **Configuration:** #1
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | root:org:jboss:cdi:tck:util:ActionSequence:getData | 0.9215867999999998 |
+| 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor | 0.149885205 |
+| 3 | root:org:jboss:cdi:tck:util:Timer:start | 0.13180296399999997 |
+| 4 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.13180296399999997 |
+| 5 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:getTestTimeoutFactor| 0.10164503999999999 |
+| 6 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.10164503999999999 |
+| 7 | root:org:jboss:cdi:tck:util:Timer:clearStopConditions| 0.07327110100000003 |
+| 8 | **root:org:jboss:cdi:tck:util:ActionSequence:toString** | 0.03731706 |
