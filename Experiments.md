@@ -430,3 +430,51 @@ features_weights: # sum must be 1
 | 13 | root:org:jboss:cdi:tck:util:ActionSequence:addAction | 0.003970634 |
 | 14 | root:org:jboss:cdi:tck:util:ActionSequence:add | 0.002958533 |
 | 15 | root:org:jboss:cdi:tck:util:ActionSequence:checkStringValue | 0.002958533 |
+
+#### Rank #8
+- **Schwa:** Goodness
+- **Commit:** 1bc2e2d
+- **Diagnostic Cost:** 0
+- **Configuration:** #2
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:jboss:cdi:tck:util:ActionSequence:toString** | 0.6721633400000001 |
+| 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor | 0.3615815700000001 |
+| 3 | root:org:jboss:cdi:tck:util:Timer:start | 0.180790814 |
+| 4 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.180790814 |
+| 5 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence | 0.08402063200000001 |
+| 6 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:getTestTimeoutFactor | 0.04519773600000001 |
+| 7 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.04519773600000001 |
+| 8 | root:org:jboss:cdi:tck:util:Timer:reset | 0.04519773600000001 |
+| 9 | root:org:jboss:cdi:tck:util:Timer:clearStopConditions | 0.04519773600000001 |
+| 10 | root:org:jboss:cdi:tck:util:ActionSequence:reset | 0.042010326 |
+| 11 | root:org:jboss:cdi:tck:util:ActionSequence:addAction | 0.042010326 |
+| 12 | root:org:jboss:cdi:tck:util:ActionSequence:getData | 0.028512467 |
+| 13 | root:org:jboss:cdi:tck:impl:ConfigurationFactory:get | 0.0056497171999999995 |
+| 14 | root:org:jboss:cdi:tck:util:ActionSequence:add | 0.0026256411 |
+| 15 | root:org:jboss:cdi:tck:util:ActionSequence:checkStringValue | 0.0026256411 |
+
+#### Rank #9
+- **Schwa:** Goodness
+- **Commit:** 1bc2e2d
+- **Diagnostic Cost:** 0
+- **Configuration:** #3
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:jboss:cdi:tck:util:ActionSequence:toString** | 0.6721633400000001 |
+| 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor | 0.3615815700000001 |
+| 3 | root:org:jboss:cdi:tck:util:Timer:start | 0.180790814 |
+| 4 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.180790814 |
+| 5 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence | 0.08402063200000001 |
+| 6 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:getTestTimeoutFactor | 0.04519773600000001 |
+| 7 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.04519773600000001 |
+| 8 | root:org:jboss:cdi:tck:util:Timer:reset | 0.04519773600000001 |
+| 9 | root:org:jboss:cdi:tck:util:Timer:clearStopConditions | 0.04519773600000001 |
+| 10 | root:org:jboss:cdi:tck:util:ActionSequence:reset | 0.042010326 |
+| 11 | root:org:jboss:cdi:tck:util:ActionSequence:addAction | 0.042010326 |
+| 12 | root:org:jboss:cdi:tck:util:ActionSequence:getData | 0.028512467 |
+| 13 | root:org:jboss:cdi:tck:impl:ConfigurationFactory:get | 0.0056497171999999995 |
+| 14 | root:org:jboss:cdi:tck:util:ActionSequence:add | 0.0026256411 |
+| 15 | root:org:jboss:cdi:tck:util:ActionSequence:checkStringValue | 0.0026256411 |
