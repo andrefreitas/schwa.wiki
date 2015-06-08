@@ -278,6 +278,14 @@ features_weights: # sum must be 1
   fixes: 0.70
   authors: 0.15
 ```
+#### Configuration #2
+```yaml
+commits: 20 # maximum commits
+features_weights: # sum must be 1
+  revisions: 0.7
+  fixes: 0.15
+  authors: 0.15
+```
 
 ### Ranks
 
@@ -341,3 +349,21 @@ features_weights: # sum must be 1
 | 1 | **root:org:jboss:cdi:tck:util:ActionSequence:toString**| 0.46210460000000003 |
 | 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor| 0.32066443000000006 |
 | 3 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence | 0.13764563 |
+
+#### Rank #5
+- **Schwa:** Both
+- **Commit:** 1bc2e2d
+- **Diagnostic Cost:** 7
+- **Configuration:** #2
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | root:org:jboss:cdi:tck:util:ActionSequence:getData| 0.9203063402 |
+| 2 | root:org:jboss:cdi:tck:util:Timer:start | 0.2822266820000001 |
+| 3 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.2822266820000001 |
+| 4 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:getTestTimeoutFactor | 0.0705567322 |
+| 5 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.0705567322 |
+| 6 | root:org:jboss:cdi:tck:util:Timer:reset | 0.0705567322 |
+| 7 | root:org:jboss:cdi:tck:util:Timer:clearStopConditions | 0.0705567322 |
+| 8 | **root:org:jboss:cdi:tck:util:ActionSequence:toString** | 0.05513941014 |
+| 9 | root:org:jboss:cdi:tck:impl:ConfigurationFactory:get | 0.008819586880000002 |
