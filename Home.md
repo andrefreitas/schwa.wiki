@@ -14,6 +14,9 @@ You can view [the slides here.](https://docs.google.com/presentation/d/1ABXt0JNh
 * [Requirements](Requirements)
 * [Experiments](Experiments)
 
+## Enhancement proposals
+* [Modified TWR](Modified-TWR)
+
 ## Contributors
 * [André Freitas](https://github.com/andrefreitas) - Developer
 * [Rui Maranhão](https://github.com/ruimaranhao) - Supervisor
