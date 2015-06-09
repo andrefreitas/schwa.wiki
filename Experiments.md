@@ -305,6 +305,15 @@ features_weights: # sum must be 1
   authors: 0
 time_range: 0.6
 ```
+#### Configuration #5
+```yaml
+commits: 5 # maximum commits
+features_weights: # sum must be 1
+  revisions: 0.15
+  fixes: 0.70
+  authors: 0.15
+time_range: 0.6
+```
 
 ### Ranks
 
@@ -541,7 +550,7 @@ time_range: 0.6
 #### Rank #11
 - **Schwa:** Priors and Goodnesses
 - **Commit:** 1bc2e2d
-- **Diagnostic Cost:** 9
+- **Diagnostic Cost:** 0
 - **Configuration:** #4
 
 | Pos | Component | Probability |
@@ -561,3 +570,27 @@ time_range: 0.6
 | 13 | root:org:jboss:cdi:tck:impl:ConfigurationFactory:get | 0.0056497132 |
 | 14 | root:org:jboss:cdi:tck:util:ActionSequence:add | 0.0022424301 |
 | 15 | root:org:jboss:cdi:tck:util:ActionSequence:checkStringValue | 0.0022424301 |
+
+#### Rank #12
+- **Schwa:** Priors and Goodnesses
+- **Commit:** 1bc2e2d
+- **Diagnostic Cost:** 9
+- **Configuration:** #5
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | **root:org:jboss:cdi:tck:util:ActionSequence:toString** | 0.57406163 |
+| 2 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:setTestTimeoutFactor | 0.46715352000000004 |
+| 3 | root:org:jboss:cdi:tck:util:ActionSequence:getData | 0.17030198000000002 |
+| 4 | root:org:jboss:cdi:tck:util:Timer:start | 0.116788388 |
+| 5 | root:org:jboss:cdi:tck:util:Timer:checkConfiguration | 0.116788388 |
+| 6 | root:org:jboss:cdi:tck:util:ActionSequence:getSequence | 0.07175763900000001 |
+| 7 | root:org:jboss:cdi:tck:impl:ConfigurationImpl:getTestTimeoutFactor | 0.05839411999999999 |
+| 8 | root:org:jboss:cdi:tck:util:Timer:setDelay | 0.05839411999999999 |
+| 9 | root:org:jboss:cdi:tck:util:ActionSequence:reset | 0.035878809 |
+| 10 | root:org:jboss:cdi:tck:util:ActionSequence:addAction | 0.035878809 |
+| 11 | root:org:jboss:cdi:tck:util:Timer:reset | 0.0291970646 |
+| 12 | root:org:jboss:cdi:tck:util:Timer:clearStopConditions | 0.0291970646 |
+| 13 | root:org:jboss:cdi:tck:impl:ConfigurationFactory:get | 0.0072992712000000005 |
+| 14 | root:org:jboss:cdi:tck:util:ActionSequence:add | 0.0022424307 |
+| 15 | root:org:jboss:cdi:tck:util:ActionSequence:checkStringValue | 0.0022424307 |
