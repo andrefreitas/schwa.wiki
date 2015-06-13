@@ -116,6 +116,8 @@ The diagnostic cost can be described as the average distance a faulty component 
 |8207a55 | Introduced a bug | Added a defect in DateTime.java in withZoneRetainfields()|
 |74149c0 | Inserted a bug| Added a defect in Duration.java in minus()|
 |22a5f71 | Fixed withZoneRetainFields bug | Fixed withZoneRetainfields() bug|
+|0945c34 | Fixed and introduced a bug. | Fixed minus() bug and added another bug|
+|92adf94 | Fixed and added bug in getMaximumValue() | Fixed previous bug and added on in getMaximumValue()|
 
 8207a55
 ```patch
@@ -142,9 +144,20 @@ The diagnostic cost can be described as the average distance a faulty component 
          return withDurationAdded(amount.getMillis(), -1);
      }
 ```
-
-
-
+92adf94
+```patch
+--- a/src/main/java/org/joda/time/chrono/BasicDayOfMonthDateTimeField.java
++++ b/src/main/java/org/joda/time/chrono/BasicDayOfMonthDateTimeField.java
+@@ -83,7 +83,7 @@ final class BasicDayOfMonthDateTimeField extends PreciseDurationDateTimeField {
+                 int month = values[i];
+                 for (int j = 0; j < size; j++) {
+                     if (partial.getFieldType(j) == DateTimeFieldType.year()) {
+-                        int year = values[j];
++                        int year = values[i];
+                         return iChronology.getDaysInYearMonth(year, month);
+                     }
+                 }
+```
 ### Schwa configuration
 #### Configuration #1
 ```yaml
@@ -153,6 +166,16 @@ features_weights: # sum must be 1
   revisions: 0.25
   fixes: 0.5
   authors: 0.25
+```
+
+#### Configuration #2
+```yaml
+commits: 5 # maximum commits
+features_weights: # sum must be 1
+  revisions: 0.15
+  fixes: 0.70
+  authors: 0.15
+time_range: 0.6
 ```
 
 ### Ranks
@@ -253,6 +276,58 @@ features_weights: # sum must be 1
 | 2 | root:org:joda:time:Duration:withDurationAdded| 0.00418174 |
 | 3 | root:org:joda:time:base:BaseDuration:getMillis| 1.41862E-12 |
 
+#### Rank #8
+- **Schwa:** None
+- **Commit:** 22a5f71 
+- **Diagnostic Cost:** 20
+- **Configuration:** #1
+
+| Pos | Component | Probability | 
+|--------|-------------|-------------|
+| 1 | root:org:joda:time:YearMonthDay:Property:getField | 0.940106 |
+| 2 | root:org:joda:time:YearMonthDay:getYear | 0.0183859 |
+| 3 | root:org:joda:time:YearMonthDay:getMonthOfYear | 0.0183859 |
+| 4 | root:org:joda:time:YearMonthDay:getDayOfMonth | 0.0183859 |
+| 5 | root:org:joda:time:YearMonthDay:monthOfYear | 0.00455736890100772 |
+| 6 | root:org:joda:time:YearMonthDay:Property:addToCopy | 0.0043471098888 |
+| 7 | root:org:joda:time:YearMonthDay:dayOfMonth | 1.278863395E-4 |
+| 8 | root:org:joda:time:YearMonthDay:getField | 1.24907E-4 |
+| 9 | root:org:joda:time:DateTimeUtils:isContiguous | 1.2184373120000001E-4 |
+| 10 | root:org:joda:time:YearMonthDay:Property:setCopy | 5.410890715234809E-5 |
+| 11 | root:org:joda:time:YearMonthDay:Property:addWrapFieldToCopy | 5.1873813508652934E-5 |
+| 12 | root:org:joda:time:DateTimeFieldType:StandardDateTimeFieldType:equals | 1.185051286295E-6 |
+| 13 | root:org:joda:time:field:FieldUtils:getWrappedValue | 1.9458002869999997E-7 |
+| 14 | root:org:joda:time:YearMonthDay:getFieldType | 2.07265E-13 |
+| 15 | root:org:joda:time:base:BasePartial:getValues | 4.14864E-14 |
+| 16 | root:org:joda:time:YearMonthDay:size | 3.28955E-17 |
+| 17 | root:org:joda:time:field:BaseDateTimeField:set | 1.40126E-19 |
+| 18 | root:org:joda:time:field:BaseDurationField:getType | 1.161999723305E-19 |
+| 19 | root:org:joda:time:chrono:BasicYearDateTimeField:getMinimumValue | 6.76597E-25 |
+| 20 | root:org:joda:time:chrono:BasicChronology:getDaysInMonthMax | 2.52298E-33 |
+| 21 | **root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValue** | 9.80092E-45 |
+| 22 | root:org:joda:time:chrono:BaseChronology:get | 3.2351810690700007E-51 |
+| 23 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getRangeDurationField | 5.7238876588999996E-55 |
+| 24 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getRangeDurationField | 1.0880984617699999E-55 |
+| 25 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getMinimumValue | 1.04174E-63 |
+| 26 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getMaximumValue | 2.51456E-64 |
+| 27 | root:org:joda:time:field:ImpreciseDateTimeField:getDurationField | 3.3687597400000004E-73 |
+| 28 | root:org:joda:time:chrono:BasicYearDateTimeField:getMaximumValue | 3.32326E-85 |
+| 29 | root:org:joda:time:base:BasePartial:getValue | 4.05317E-104 |
+| 30 | root:org:joda:time:UTCDateTimeZone:hashCode | 7.48617E-114 |
+| 31 | root:org:joda:time:base:BasePartial:getChronology | 1.62014E-127 |
+| 32 | root:org:joda:time:chrono:BaseChronology:validate | 3.4425E-134 |
+| 33 | root:org:joda:time:chrono:AssembledChronology:years | 2.1273443183E-148 |
+| 34 | root:org:joda:time:base:AbstractPartial:getField | 2.43634E-149 |
+| 35 | root:org:joda:time:chrono:AssembledChronology:months | 2.05696108923E-177 |
+| 36 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:add | 3.816385592040001E-200 |
+| 37 | root:org:joda:time:chrono:BasicChronology:getMonthOfYear | 3.1407638852900006E-246 |
+| 38 | root:org:joda:time:chrono:BasicGJChronology:getDaysInMonthMaxForSet | 5.16328213695E-252 |
+| 39 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValueForSet | 3.205952056930001E-253 |
+| 40 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:set | 1.47836554273E-259 |
+| 41 | root:org:joda:time:field:PreciseDurationDateTimeField:set | 4.409127009170001E-264 |
+| 42 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:get | 3.7976691266800004E-266 |
+| 43 | root:org:joda:time:field:PreciseDurationDateTimeField:getDurationField | 6.229815478700001E-269 |
+| 44 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMinimumValue | 2.45274E-303 |
 
 ## github/cdi-tck
 ### Changes
