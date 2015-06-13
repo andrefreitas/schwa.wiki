@@ -278,9 +278,9 @@ time_range: 0.6
 
 #### Rank #8
 - **Schwa:** None
-- **Commit:** 22a5f71 
+- **Commit:** 92adf94
 - **Diagnostic Cost:** 20
-- **Configuration:** #1
+- **Configuration:** #2
 
 | Pos | Component | Probability | 
 |--------|-------------|-------------|
@@ -328,6 +328,59 @@ time_range: 0.6
 | 42 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:get | 3.7976691266800004E-266 |
 | 43 | root:org:joda:time:field:PreciseDurationDateTimeField:getDurationField | 6.229815478700001E-269 |
 | 44 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMinimumValue | 2.45274E-303 |
+
+#### Rank #9
+- **Schwa:** Both
+- **Commit:** 92adf94
+- **Diagnostic Cost:** 21
+- **Configuration:** #2
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | root:org:joda:time:TestYearMonthDay_Properties:check | 0.999734 |
+| 2 | root:org:joda:time:YearMonthDay:Property:addToCopy | 2.57932368152E-4 |
+| 3 | root:org:joda:time:YearMonthDay:monthOfYear | 2.4996463054015E-4 |
+| 4 | root:org:joda:time:YearMonthDay:Property:setCopy | 7.999348388094021E-6 |
+| 5 | root:org:joda:time:YearMonthDay:Property:addWrapFieldToCopy | 7.998860176268801E-6 |
+| 6 | root:org:joda:time:YearMonthDay:Property:getField | 7.62737E-6 |
+| 7 | root:org:joda:time:YearMonthDay:dayOfMonth | 3.14858625888E-8 |
+| 8 | root:org:joda:time:DateTimeUtils:isContiguous | 1.22991912769E-10 |
+| 9 | root:org:joda:time:YearMonthDay:getYear | 3.55177E-15 |
+| 10 | root:org:joda:time:YearMonthDay:getMonthOfYear | 3.55177E-15 |
+| 11 | root:org:joda:time:YearMonthDay:getDayOfMonth | 3.55177E-15 |
+| 12 | root:org:joda:time:field:FieldUtils:getWrappedValue | 7.104410571155501E-21 |
+| 13 | root:org:joda:time:YearMonthDay:getField | 3.08067E-33 |
+| 14 | root:org:joda:time:DateTimeFieldType:StandardDateTimeFieldType:equals | 4.06945170167E-34 |
+| 15 | root:org:joda:time:YearMonthDay:getFieldType | 1.83622E-40 |
+| 16 | root:org:joda:time:base:BasePartial:getValues | 4.59056E-41 |
+| 17 | root:org:joda:time:YearMonthDay:size | 8.96593E-44 |
+| 18 | root:org:joda:time:field:BaseDurationField:getType | 7.402282009300001E-46 |
+| 19 | root:org:joda:time:field:BaseDateTimeField:set | 7.00463E-46 |
+| 20 | root:org:joda:time:chrono:BasicYearDateTimeField:getMinimumValue | 1.06882E-50 |
+| 21 | root:org:joda:time:chrono:BasicChronology:getDaysInMonthMax | 1.59267E-58 |
+| 22 | **root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValue** | 2.31764E-69 |
+| 23 | root:org:joda:time:chrono:BaseChronology:get | 5.8393760514E-76 |
+| 24 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getRangeDurationField | 2.85125629617E-79 |
+| 25 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getRangeDurationField | 7.1281404904E-80 |
+| 26 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getMinimumValue | 1.00512E-87 |
+| 27 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getMaximumValue | 2.51279E-88 |
+| 28 | root:org:joda:time:field:ImpreciseDateTimeField:getDurationField | 4.94613736087E-97 |
+| 29 | root:org:joda:time:chrono:BasicYearDateTimeField:getMaximumValue | 8.51366E-109 |
+| 30 | root:org:joda:time:base:BasePartial:getValue | 1.84611E-127 |
+| 31 | root:org:joda:time:UTCDateTimeZone:hashCode | 4.2983E-137 |
+| 32 | root:org:joda:time:base:BasePartial:getChronology | 1.22165E-150 |
+| 33 | root:org:joda:time:chrono:BaseChronology:validate | 2.91264E-157 |
+| 34 | root:org:joda:time:chrono:AssembledChronology:years | 1.09351966956E-171 |
+| 35 | root:org:joda:time:base:AbstractPartial:getField | 2.58694E-172 |
+| 36 | root:org:joda:time:chrono:AssembledChronology:months | 1.38022001215E-200 |
+| 37 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:add | 1.46136626572E-222 |
+| 38 | root:org:joda:time:chrono:BasicChronology:getMonthOfYear | 6.399393111199999E-269 |
+| 39 | root:org:joda:time:chrono:BasicGJChronology:getDaysInMonthMaxForSet | 1.22058991004E-274 |
+| 40 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValueForSet | 7.6286724377E-276 |
+| 41 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:set | 3.63763188444E-282 |
+| 42 | root:org:joda:time:field:PreciseDurationDateTimeField:set | 1.1101143009600003E-286 |
+| 43 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:get | 8.672799413800001E-289 |
+| 44 | root:org:joda:time:field:PreciseDurationDateTimeField:getDurationField | 3.3878144116400005E-291 |
 
 ## github/cdi-tck
 ### Changes
