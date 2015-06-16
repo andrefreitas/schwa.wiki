@@ -181,8 +181,8 @@ time_range: 0.6
 ### Ranks
 
 #### Rank #1
-- **Schwa:** Priors and Goodnesses 
-- **Commit:** 74149c0 
+- **Schwa:** Priors and Goodnesses
+- **Commit:** 74149c0
 - **Diagnostic Cost:** 1
 - **Configuration:** #1
 
@@ -197,7 +197,7 @@ time_range: 0.6
 
 #### Rank #2
 - **Schwa:** Priors
-- **Commit:** 74149c0 
+- **Commit:** 74149c0
 - **Diagnostic Cost:** 1
 - **Configuration:** #1
 
@@ -215,7 +215,7 @@ time_range: 0.6
 
 #### Rank #3
 - **Schwa:** Goodnesses
-- **Commit:** 74149c0 
+- **Commit:** 74149c0
 - **Diagnostic Cost:** 1
 - **Configuration:** #1
 
@@ -230,7 +230,7 @@ time_range: 0.6
 
 #### Rank #4
 - **Schwa:** Priors and Goodnesses
-- **Commit:** 22a5f71 
+- **Commit:** 22a5f71
 - **Diagnostic Cost:** 0
 - **Configuration:** #1
 
@@ -242,7 +242,7 @@ time_range: 0.6
 
 #### Rank #5
 - **Schwa:** Goodnesses
-- **Commit:** 22a5f71 
+- **Commit:** 22a5f71
 - **Diagnostic Cost:** 0
 - **Configuration:** #1
 
@@ -254,7 +254,7 @@ time_range: 0.6
 
 #### Rank #6
 - **Schwa:** Priors
-- **Commit:** 22a5f71 
+- **Commit:** 22a5f71
 - **Diagnostic Cost:** 1
 - **Configuration:** #1
 
@@ -266,7 +266,7 @@ time_range: 0.6
 
 #### Rank #7
 - **Schwa:** None
-- **Commit:** 22a5f71 
+- **Commit:** 22a5f71
 - **Diagnostic Cost:** 0
 - **Configuration:** #1
 
@@ -282,7 +282,7 @@ time_range: 0.6
 - **Diagnostic Cost:** 20
 - **Configuration:** #2
 
-| Pos | Component | Probability | 
+| Pos | Component | Probability |
 |--------|-------------|-------------|
 | 1 | root:org:joda:time:YearMonthDay:Property:getField | 0.940106 |
 | 2 | root:org:joda:time:YearMonthDay:getYear | 0.0183859 |
@@ -308,26 +308,7 @@ time_range: 0.6
 | 22 | root:org:joda:time:chrono:BaseChronology:get | 3.2351810690700007E-51 |
 | 23 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getRangeDurationField | 5.7238876588999996E-55 |
 | 24 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getRangeDurationField | 1.0880984617699999E-55 |
-| 25 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getMinimumValue | 1.04174E-63 |
-| 26 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getMaximumValue | 2.51456E-64 |
-| 27 | root:org:joda:time:field:ImpreciseDateTimeField:getDurationField | 3.3687597400000004E-73 |
-| 28 | root:org:joda:time:chrono:BasicYearDateTimeField:getMaximumValue | 3.32326E-85 |
-| 29 | root:org:joda:time:base:BasePartial:getValue | 4.05317E-104 |
-| 30 | root:org:joda:time:UTCDateTimeZone:hashCode | 7.48617E-114 |
-| 31 | root:org:joda:time:base:BasePartial:getChronology | 1.62014E-127 |
-| 32 | root:org:joda:time:chrono:BaseChronology:validate | 3.4425E-134 |
-| 33 | root:org:joda:time:chrono:AssembledChronology:years | 2.1273443183E-148 |
-| 34 | root:org:joda:time:base:AbstractPartial:getField | 2.43634E-149 |
-| 35 | root:org:joda:time:chrono:AssembledChronology:months | 2.05696108923E-177 |
-| 36 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:add | 3.816385592040001E-200 |
-| 37 | root:org:joda:time:chrono:BasicChronology:getMonthOfYear | 3.1407638852900006E-246 |
-| 38 | root:org:joda:time:chrono:BasicGJChronology:getDaysInMonthMaxForSet | 5.16328213695E-252 |
-| 39 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValueForSet | 3.205952056930001E-253 |
-| 40 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:set | 1.47836554273E-259 |
-| 41 | root:org:joda:time:field:PreciseDurationDateTimeField:set | 4.409127009170001E-264 |
-| 42 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:get | 3.7976691266800004E-266 |
-| 43 | root:org:joda:time:field:PreciseDurationDateTimeField:getDurationField | 6.229815478700001E-269 |
-| 44 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMinimumValue | 2.45274E-303 |
+
 
 #### Rank #9
 - **Schwa:** Both
@@ -361,26 +342,73 @@ time_range: 0.6
 | 22 | **root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValue** | 2.31764E-69 |
 | 23 | root:org:joda:time:chrono:BaseChronology:get | 5.8393760514E-76 |
 | 24 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getRangeDurationField | 2.85125629617E-79 |
-| 25 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getRangeDurationField | 7.1281404904E-80 |
-| 26 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getMinimumValue | 1.00512E-87 |
-| 27 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getMaximumValue | 2.51279E-88 |
-| 28 | root:org:joda:time:field:ImpreciseDateTimeField:getDurationField | 4.94613736087E-97 |
-| 29 | root:org:joda:time:chrono:BasicYearDateTimeField:getMaximumValue | 8.51366E-109 |
-| 30 | root:org:joda:time:base:BasePartial:getValue | 1.84611E-127 |
-| 31 | root:org:joda:time:UTCDateTimeZone:hashCode | 4.2983E-137 |
-| 32 | root:org:joda:time:base:BasePartial:getChronology | 1.22165E-150 |
-| 33 | root:org:joda:time:chrono:BaseChronology:validate | 2.91264E-157 |
-| 34 | root:org:joda:time:chrono:AssembledChronology:years | 1.09351966956E-171 |
-| 35 | root:org:joda:time:base:AbstractPartial:getField | 2.58694E-172 |
-| 36 | root:org:joda:time:chrono:AssembledChronology:months | 1.38022001215E-200 |
-| 37 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:add | 1.46136626572E-222 |
-| 38 | root:org:joda:time:chrono:BasicChronology:getMonthOfYear | 6.399393111199999E-269 |
-| 39 | root:org:joda:time:chrono:BasicGJChronology:getDaysInMonthMaxForSet | 1.22058991004E-274 |
-| 40 | root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValueForSet | 7.6286724377E-276 |
-| 41 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:set | 3.63763188444E-282 |
-| 42 | root:org:joda:time:field:PreciseDurationDateTimeField:set | 1.1101143009600003E-286 |
-| 43 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:get | 8.672799413800001E-289 |
-| 44 | root:org:joda:time:field:PreciseDurationDateTimeField:getDurationField | 3.3878144116400005E-291 |
+
+#### Rank #10
+- **Schwa:** Goodness
+- **Commit:** 92adf94
+- **Diagnostic Cost:** 21
+- **Configuration:** #2
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | root:org:joda:time:TestYearMonthDay_Properties:check | 0.999734 |
+| 2 | root:org:joda:time:YearMonthDay:Property:addToCopy | 2.57932368152E-4 |
+| 3 | root:org:joda:time:YearMonthDay:monthOfYear | 2.4996463054015E-4 |
+| 4 | root:org:joda:time:YearMonthDay:Property:setCopy | 7.999348388094021E-6 |
+| 5 | root:org:joda:time:YearMonthDay:Property:addWrapFieldToCopy | 7.998860176268801E-6 |
+| 6 | root:org:joda:time:YearMonthDay:Property:getField | 7.62737E-6 |
+| 7 | root:org:joda:time:YearMonthDay:dayOfMonth | 3.14858625888E-8 |
+| 8 | root:org:joda:time:DateTimeUtils:isContiguous | 1.22991912769E-10 |
+| 9 | root:org:joda:time:YearMonthDay:getYear | 3.55177E-15 |
+| 10 | root:org:joda:time:YearMonthDay:getMonthOfYear | 3.55177E-15 |
+| 11 | root:org:joda:time:YearMonthDay:getDayOfMonth | 3.55177E-15 |
+| 12 | root:org:joda:time:field:FieldUtils:getWrappedValue | 7.104410571155501E-21 |
+| 13 | root:org:joda:time:YearMonthDay:getField | 3.08067E-33 |
+| 14 | root:org:joda:time:DateTimeFieldType:StandardDateTimeFieldType:equals | 4.06945170167E-34 |
+| 15 | root:org:joda:time:YearMonthDay:getFieldType | 1.83622E-40 |
+| 16 | root:org:joda:time:base:BasePartial:getValues | 4.59056E-41 |
+| 17 | root:org:joda:time:YearMonthDay:size | 8.96593E-44 |
+| 18 | root:org:joda:time:field:BaseDurationField:getType | 2.96091670371E-45 |
+| 19 | root:org:joda:time:field:BaseDateTimeField:set | 7.00463E-46 |
+| 20 | root:org:joda:time:chrono:BasicYearDateTimeField:getMinimumValue | 1.06882E-50 |
+| 21 | root:org:joda:time:chrono:BasicChronology:getDaysInMonthMax | 1.59267E-58 |
+| 22 | **root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValue** | 2.31764E-69 |
+| 23 | root:org:joda:time:chrono:BaseChronology:get | 5.8393760514E-76 |
+| 24 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getRangeDurationField | 5.702512792300001E-79 |
+
+#### Rank #11
+- **Schwa:** Prior
+- **Commit:** 92adf94
+- **Diagnostic Cost:** 20
+- **Configuration:** #2
+
+| Pos | Component | Probability |
+|--------|-------------|-------------|
+| 1 | root:org:joda:time:YearMonthDay:Property:getField | 0.940106 |
+| 2 | root:org:joda:time:YearMonthDay:getYear | 0.0183859 |
+| 3 | root:org:joda:time:YearMonthDay:getMonthOfYear | 0.0183859 |
+| 4 | root:org:joda:time:YearMonthDay:getDayOfMonth | 0.0183859 |
+| 5 | root:org:joda:time:YearMonthDay:monthOfYear | 0.004557368901007721 |
+| 6 | root:org:joda:time:YearMonthDay:Property:addToCopy | 0.0043471098888 |
+| 7 | root:org:joda:time:YearMonthDay:dayOfMonth | 1.278863395E-4 |
+| 8 | root:org:joda:time:YearMonthDay:getField | 1.24907E-4 |
+| 9 | root:org:joda:time:DateTimeUtils:isContiguous | 1.2184373120000001E-4 |
+| 10 | root:org:joda:time:YearMonthDay:Property:setCopy | 5.41089071523481E-5 |
+| 11 | root:org:joda:time:YearMonthDay:Property:addWrapFieldToCopy | 5.187381350865295E-5 |
+| 12 | root:org:joda:time:DateTimeFieldType:StandardDateTimeFieldType:equals | 1.185051286295E-6 |
+| 13 | root:org:joda:time:field:FieldUtils:getWrappedValue | 1.9458002869999997E-7 |
+| 14 | root:org:joda:time:YearMonthDay:getFieldType | 2.07265E-13 |
+| 15 | root:org:joda:time:base:BasePartial:getValues | 4.14864E-14 |
+| 16 | root:org:joda:time:YearMonthDay:size | 3.28955E-17 |
+| 17 | root:org:joda:time:field:BaseDurationField:getType | 5.426526289420001E-19 |
+| 18 | root:org:joda:time:field:BaseDateTimeField:set | 1.40126E-19 |
+| 19 | root:org:joda:time:chrono:BasicYearDateTimeField:getMinimumValue | 6.76597E-25 |
+| 20 | root:org:joda:time:chrono:BasicChronology:getDaysInMonthMax | 2.52298E-33 |
+| 21 | **root:org:joda:time:chrono:BasicDayOfMonthDateTimeField:getMaximumValue** | 9.80092E-45 |
+| 22 | root:org:joda:time:chrono:BaseChronology:get | 3.2351810690700007E-51 |
+| 23 | root:org:joda:time:chrono:BasicMonthOfYearDateTimeField:getRangeDurationField | 5.7238876588999996E-55 |
+
+
 
 ## github/cdi-tck
 ### Changes
@@ -395,7 +423,7 @@ time_range: 0.6
 -        return String.format("ActionSequence [name=%s, data=%s]", name, getData());
 +        return String.format("ActionSequenc [name=%s, data=%s]", name, getData());
      }
- 
+
 ```
 ### Schwa configuration
 #### Configuration #1
@@ -446,7 +474,7 @@ time_range: 0.6
 ### Ranks
 
 #### Rank #1
-- **Schwa:** Goodnesses 
+- **Schwa:** Goodnesses
 - **Commit:** 1bc2e2d
 - **Diagnostic Cost:** 0
 - **Configuration:** #1
@@ -461,7 +489,7 @@ time_range: 0.6
 
 
 #### Rank #2
-- **Schwa:** Priors and Goodnesses 
+- **Schwa:** Priors and Goodnesses
 - **Commit:** 1bc2e2d
 - **Diagnostic Cost:** 6
 - **Configuration:** #1
